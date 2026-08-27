@@ -1,0 +1,8 @@
+{
+  "name": "Remix 420 Robotics",
+  "description": "Open Source AI Robotics for Everyday People — Nonprofit, Donation-Funded, Community-Driven",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
